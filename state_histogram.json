@@ -1,8 +1,8 @@
 {
   "BTCUSDT:long_hist:last_time": 1797048000000,
-  "BTCUSDT:short_hist:last_time": 1796932800000,
+  "BTCUSDT:short_hist:last_time": 1797235200000,
   "ETHUSDT:long_hist:last_time": 1797048000000,
-  "ETHUSDT:short_hist:last_time": 1796961600000,
+  "ETHUSDT:short_hist:last_time": 1797235200000,
   "SOLUSDT:long_hist:last_time": 1797062400000,
   "SOLUSDT:short_hist:last_time": 1796932800000,
   "LINKUSDT:long_hist:last_time": 1797019200000,
@@ -12,13 +12,13 @@
   "INJUSDT:long_hist:last_time": 1786939200000,
   "INJUSDT:short_hist:last_time": 1786680000000,
   "BNBUSDT:long_hist:last_time": 1796976000000,
-  "BNBUSDT:short_hist:last_time": 1796961600000,
+  "BNBUSDT:short_hist:last_time": 1797235200000,
   "JTOUSD:long_hist:last_time": 1796558400000,
   "JTOUSD:short_hist:last_time": 1796198400000,
   "PAXGUSD:long_hist:last_time": 1797076800000,
-  "PAXGUSD:short_hist:last_time": 1796875200000,
-  "XMRUSD:long_hist:last_time": 1797134400000,
-  "XMRUSD:short_hist:last_time": 1796918400000,
+  "PAXGUSD:short_hist:last_time": 1797220800000,
+  "XMRUSD:long_hist:last_time": 1797264000000,
+  "XMRUSD:short_hist:last_time": 1797249600000,
   "WLDUSD:long_hist:last_time": 1797120000000,
   "WLDUSD:short_hist:last_time": 1797105600000
 }
